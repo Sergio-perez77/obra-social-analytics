@@ -69,5 +69,5 @@ El proyecto incluye un dashboard interactivo con:
 1. Clonar el repositorio:
 
 ```bash
-git clone <...>
+git clone http://https://github.com/Sergio-perez77/obra-social-analytics.git
 cd obra-social-analitycs
